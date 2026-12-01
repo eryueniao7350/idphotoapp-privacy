@@ -83,7 +83,7 @@
 <body>
   <main>
     <h1>IDPhotoApp Privacy Policy</h1>
-    <p class="updated">Last updated: July 5, 2026</p>
+    <p class="updated">Last updated: November 30, 2026</p>
 
     <p class="summary">
       IDPhotoApp is an on-device ID photo editor. User-selected photos, face position data, and person segmentation masks are processed locally on the user's device and are not uploaded, retained, sold, or shared with third parties.
@@ -99,7 +99,7 @@
 
     <h2>Face Data</h2>
     <p>
-      IDPhotoApp uses Apple Vision on the user's device to locate one face in a user-selected photo and to generate a person segmentation mask. The app uses the face rectangle, eye line, chin point, and segmentation mask only to compose an ID photo: automatic cropping and head alignment to the official photo specification, replacing the background with the officially required solid color, preview rendering, and export (including compressing the file to the required size). All of this face processing happens entirely on the device.
+      IDPhotoApp uses Apple Vision on the user's device to locate one face in a user-selected photo and to generate a person segmentation mask. The app uses the face rectangle, eye line, chin point, and segmentation mask only to compose an ID photo: automatic cropping, head alignment, background replacement, clothing-template positioning, preview rendering, and export.
     </p>
     <p>
       IDPhotoApp does not perform face recognition, identity matching, biometric identification, authentication, or comparison against any database.
@@ -110,7 +110,7 @@
       IDPhotoApp does not retain face data.
     </p>
     <p>
-      Face geometry and segmentation masks are kept only in device memory during the current edit session. They are stored temporarily in memory so the app does not need to run face detection and segmentation again for every background-color change. This temporary in-memory use is necessary to provide fast local editing and preview rendering.
+      Face geometry and segmentation masks are kept only in device memory during the current edit session. They are stored temporarily in memory so the app does not need to run face detection and segmentation again for every background, clothing, or adjustment change. This temporary in-memory use is necessary to provide fast local editing and preview rendering.
     </p>
     <p>
       The temporary face geometry and segmentation mask are discarded when the user leaves or closes the editor. They are not written to disk, saved to the photo library, uploaded to a server, or stored indefinitely.
@@ -129,7 +129,7 @@
 
     <h2>Data Collection and Tracking</h2>
     <p>
-      IDPhotoApp does not collect personal data from users for tracking. The app does not sell user data and does not use photos, face data, or exported images for advertising or cross-app tracking.
+      The app does not use photos, face data, or exported images for advertising. The iOS app uses Google AdMob to display ads, and does not intentionally provide these photos or face data to the advertising SDK. Google may process information such as IP address, device identifiers, approximate location, advertising impressions and interactions, and performance or diagnostic data to provide, measure, and improve advertising and services. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Where applicable, the app presents privacy choices before requesting ads and provides an advertising privacy options control when required.
     </p>
 
     <h2>User Control</h2>
